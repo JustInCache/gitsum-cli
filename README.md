@@ -365,7 +365,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**Made with ❤️ by the Git Summarizer Team**
+**Made with ❤️ by Ankush**
 
 [Report Bug](https://github.com/git-summarizer/git-summarizer/issues) • [Request Feature](https://github.com/git-summarizer/git-summarizer/issues)
 
